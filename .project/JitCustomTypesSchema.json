@@ -1,0 +1,47 @@
+{
+  "exportedBy": null,
+  "bundleHash": null,
+  "version": "1.0.0.0",
+  "jitAssemblyCompilerCommands": [
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 1,
+        "idRef": "NForEachUiElement_1",
+        "hash": "NForEachUiElement_1|DataTable|5qW8c24i6mCDs2LoKadoLAkFnsSQjFPEboVcoE",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "CurrentElement",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable1",
+        "hash": "NForEachUiElement_1|DataTable|CgU2BvC84492PY1aHqsZgW5mUvbI70l5jIJojwADcU",
+        "assemblyName": "Studio.Generated.TypedDataTable1"
+      }
+    },
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 2,
+        "idRef": "NForEachUiElement_1",
+        "hash": "NForEachUiElement_1|DataTable|5qW8c24i6mCDs2LoKadoLAkFnsSQjFPEboVcoE",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "CurrentElement",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable2",
+        "hash": "NForEachUiElement_1|DataTable|CgU2BvC84492PY1aHqsZgW5mUvbI70l5jIJojwADcU",
+        "assemblyName": "Studio.Generated.TypedDataTable2"
+      }
+    }
+  ]
+}

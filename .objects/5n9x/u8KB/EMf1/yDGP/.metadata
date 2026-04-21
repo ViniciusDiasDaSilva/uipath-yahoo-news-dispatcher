@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Stories for you",
+  "Type": "Element",
+  "Id": "yDGPWLlbjUSj6mlrJf5WJA",
+  "Reference": "2mo6cFe5AE--bWmuF3UEsQ/yDGPWLlbjUSj6mlrJf5WJA",
+  "ParentRef": "2mo6cFe5AE--bWmuF3UEsQ/EMf1GyrGIEit9c642ka5Ow",
+  "Created": "2026-04-16T20:50:01.9543284Z",
+  "Updated": "2026-04-16T20:50:01.9543284Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.1.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

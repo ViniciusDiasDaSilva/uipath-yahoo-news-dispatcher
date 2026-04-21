@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="qD4Gl4vcNEy8AeGs6gllsg" Reference="2mo6cFe5AE--bWmuF3UEsQ/ZMzbMQ39h0aIQdHtIu3HRg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-8, -8, 1936, 1048" BrowserType="Edge" ContentHash="IOToQn7YqkaTIPsikR7fcQ" IconBase64="iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAIUSURBVGhD7ZoxTsNAEEV9FE4Q03MBLsAF4ABcIIloUlBQAlU6KIHQ0JF0NJFSIiqoEKUlGspFP2GRM2vHM7szJpYY6TVJRppnZ2bX8mZZlmUnu25nkLvZoOeKQc+5rSd3d6gZta+K70rh6xRLCdhUfNkNcjfLgg+7RdGKwE3fuekFD5rbRCsCxbtjxWIS5jZhLoCrz43xUZjfhLnA25yWWR24SzSXg6nA+QEtsz5u+2E+B1OBxT0tsz7O9sN8DmYCKIgbMc3rMROQNG/s1QdmAtzRiSanuRJMBMaHtMz6iG1ej4kAt3ljR2cZdYG2mtejLvB0Rcusj5Tm9agLcJv3+THMjUFVQDI6r4/D/BhUBaz3PVWoCUiaN3V0llET4I5OhEbzelQERnvOfX3SMqtDY3SWURGQNG/MQ8smVAS4o/PjJcxNJVmgzX1PFckC3ObVHJ1lkgQko1O7eT1JAlhNcWU5aI7OMkkC28C/wF8TLYDVd3q5vgZgM2cxKjcRJYCG3LR4vc5XgjTPArFAU/E+8GRGcy0QCzyc0lLro427IBbAfoYbkKX52ogFJBHzwkKKWIC770ds5R3AhOGG9t6/CrEA9+HFavdJEQuApi205eaNEiUA0KBVgdW4reJBtABAof4VKhoWT2f0N9Zkw24eM/gFRw1wyCP4oiNMloc9ungXhvnPYY/ScZtOHPpA4fjX+OK/AVnfv5wAODkKAAAAAElFTkSuQmCC" Reference="2mo6cFe5AE--bWmuF3UEsQ/ZMzbMQ39h0aIQdHtIu3HRg" Selector="&lt;html app='msedge.exe' title='Yahoo News: Latest and Breaking News, Headlines, Live Updates, and More' /&gt;" Url="https://www.yahoo.com/news/" Version="V2">
+      <TargetApp.Arguments>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.Arguments>
+      <TargetApp.WorkingDirectory>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.WorkingDirectory>
+      <imageRef attrName="InformativeScreenshot" originalValue="d7b7c40dc239669a6dde35234a4def51.jpg" xmlns="">0tfDhVUsJIkqiheljeaEYsw</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

@@ -1,0 +1,6 @@
+{
+  "Name": "YahooNews_Dispatcher",
+  "ProjectType": "Process",
+  "Description": " Este processo le os dados de um arquivo CSV e adiciona os itens na fila.\r\nThis process reads the data from a CSV file and adds the items to the queue.",
+  "MainFile": "Main.xaml"
+}

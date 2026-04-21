@@ -1,0 +1,17 @@
+﻿{
+  "Name": "UL",
+  "Type": "Element",
+  "TaxonomyType": "Listbox",
+  "Id": "fgcGRkw2XkuHxsZpHpkWPA",
+  "Reference": "2mo6cFe5AE--bWmuF3UEsQ/fgcGRkw2XkuHxsZpHpkWPA",
+  "ParentRef": "2mo6cFe5AE--bWmuF3UEsQ/ZMzbMQ39h0aIQdHtIu3HRg",
+  "Created": "2026-04-16T21:10:00.4779056Z",
+  "Updated": "2026-04-20T04:51:02.7991736Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.1.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

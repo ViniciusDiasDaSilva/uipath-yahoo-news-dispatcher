@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Yahoo News Latest and Breaking News, Hea",
+  "Type": "Screen",
+  "Id": "ZMzbMQ39h0aIQdHtIu3HRg",
+  "Reference": "2mo6cFe5AE--bWmuF3UEsQ/ZMzbMQ39h0aIQdHtIu3HRg",
+  "ParentRef": "2mo6cFe5AE--bWmuF3UEsQ/u8KBQLv-aky5Fp1fbE5gZQ",
+  "Created": "2026-04-16T21:08:59.4421036Z",
+  "Updated": "2026-04-16T21:08:59.4421036Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.1.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

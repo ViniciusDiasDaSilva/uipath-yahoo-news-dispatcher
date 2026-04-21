@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="IL752-ZYl0qlY2qQcwnw_w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="yahoo.com/news" DesignTimeRectangle="311, 437, 861, 24" FullSelectorArgument="&lt;webctrl aaname='Stories for you' parentid='strm' tag='DIV' /&gt;" Guid="1953b2f0-8c17-4c27-b55a-9ca55b1fd588" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Yahoo News: Latest and Breaking News, Headlines, Live Updates, and More' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="ed0a32bb5ab0b176361358fe75e72654.jpg" xmlns="">0eIVocy7zz023P9YS2xf4ew</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">ElementScope</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
